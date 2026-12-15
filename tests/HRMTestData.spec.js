@@ -15,7 +15,7 @@ testdata.forEach((data)=>{
         await LoignHrm.enterPassword(data.password);
         await LoignHrm.clickLoginBtn()
 
-
+        await page.waitForTimeout(3000)
 
    })
 
