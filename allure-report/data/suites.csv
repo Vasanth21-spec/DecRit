@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4","Test case 1","All test suite","2026-12-24","passed","2026-12-24","","","",""
+"","1","Test case 2","All test suite","2026-12-24","passed","2026-12-24","","","",""
+"","372","test case 1","all suite","2026-12-24","passed","2026-12-24","","","",""
+"","432","test case2","all suite","2026-12-24","passed","2026-12-24","","","",""

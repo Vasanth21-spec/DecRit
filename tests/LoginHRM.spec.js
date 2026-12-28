@@ -1,4 +1,4 @@
-const{test,expect}=require('@playwright/test')
+const { test, expect } = require('@playwright/test')
 
 const LoginPage = require('../Pages/LoginPages');
 
@@ -6,24 +6,24 @@ const PimPage = require('../Pages/Pim.js')
 
 const AddEmpDetails = require('../Pages/Add.js')
 
-test('Login to OrangeHRM Page',async({page})=>{ 
+test('Login to OrangeHRM Page', async ({ page }) => {
 
 
     let loginpage = new LoginPage(page);
 
     await loginpage.navigateHrmLoginPage();
-    await loginpage.login("Admin","admin123");
+    await loginpage.login("Admin", "admin123");
     // await loginpage.dashBoardisVisible();
 
     await page.waitForTimeout(3000)
 
-     let pimpage = new PimPage(page);
+    let pimpage = new PimPage(page);
 
     await pimpage.Pimdetails()
-    await pimpage.enterEmpName("gaya") 
+    await pimpage.enterEmpName("gaya")
     await pimpage.enterEmpId("121312")
-    await pimpage.enterEmpStauts("Full-Time Permanent")                          
-    await pimpage.enterEmpIncludes()   
+    await pimpage.enterEmpStauts("Full-Time Permanent")
+    await pimpage.enterEmpIncludes()
     await pimpage.enterEmpSupName("John David Doe")
     await pimpage.enterEmpJobTitle("QA Engineer")
     await pimpage.enterEmpSubUnits("Quality Assurance")
@@ -31,9 +31,9 @@ test('Login to OrangeHRM Page',async({page})=>{
 
     await page.waitForTimeout(3000)
 
-    
+
     let pimAdd = new AddEmpDetails(page);
-      
+
     await pimAdd.enterPim()
     await pimAdd.enterAddClick()
     await pimAdd.enterEmpFirst("vasanth")
@@ -42,8 +42,8 @@ test('Login to OrangeHRM Page',async({page})=>{
     await pimAdd.enterEmpIdDetails("0379")
     await pimAdd.enterSaveBtn()
 
-     await page.waitForTimeout(3000);
-        
+    await page.waitForTimeout(3000);
+
 
 
 

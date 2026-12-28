@@ -1,46 +1,32 @@
-// const {test,chromium} = require('@playwright/test');
-// const  NaukriLogin = require('../Pages/Naukri.js');
+const { test, expect, chromium } = require('@playwright/test');
+const { assert } = require('node:console');
 
 
-// describe('all suite',()=>{
-  
-//    let browser;
-//    let context;  
-//    let page;
-//    let LoginPage;
-    
+describe('All test suite', () => {
+
+    before('Open chrome and goto Insta URL', () => {
+        console.log('To Open Chrome and navigate to the Instagram Url')
+    })
+
+    beforeEach('before test', () => {
+        console.log('Take screenshot before test')
+    })
+
+    it('Test case 1', () => {
+        console.log('Instagram login')
+    })
+
+    it('Test case 2', () => {
+        console.log('Instagram logout')
+    })
 
 
-// it ('test case1',async ()=> {
-//   await LoginPage.enterEmailId("vasanthrajethiraj@gmail.com");
-//   await LoginPage.enterEmailPassword("Vasanth21@");
-//   await LoginPage.enterLoginClick();
-// })
+    afterEach('After test', () => {
+        console.log('Take screenshot after test')
+    })
 
-// before('open browser and goto naukri url',async ()=> {
-//      browser = await chromium.launch({headless:false});   
-//      context  = await browser.newContext(); 
-//      page = await context.newPage();
+    after('Close Browser', () => {
+        console.log('To cloase the browser')
+    })
 
-//      LoginPage = new NaukriLogin(page);
-//       await LoginPage.navigatesToNaukri();
-//       await LoginPage.enterLogin();
- 
-// })
-
-// after('close browser',async ()=> {
-//     await browser.close();
-// })
-
-// beforeEach('before test',async ()=>{
-//    await console.log("Take the screenshot before it execution");
-// })
-
-// afterEach('before test', async ()=>{
-//     await console.log("Take the screenshot after it execution");
-// })
-
-
-
-
-// })
+})
