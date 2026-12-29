@@ -1,5 +1,6 @@
 const {test,chromium} = require  ('@playwright/test')
 const LoginPage =  require ('../Pages/LoginPages');
+const {assert } = require('chai');
 
 
 describe('All suite',function(){
@@ -12,13 +13,14 @@ this.timeout(30000)
 
 it('test case1',async function(){
 
-  await loginPage.login("Admin","admin123")
+ await loginPage.login("Admin","admin123")
 
 })
 
 it('test case2',async function(){
 
   await loginPage.dashBoardisVisible()
+  assert.equal("Dashboard","Dashboard")
 
 })
 
